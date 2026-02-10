@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Montre Élégance Pro</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Produit -->
+    <div class="container">
+        <h1 class="product-title">Montre Élégance Pro</h1>
+
+        <img src="w1.jpg" alt="Montre Élégance Pro" class="product-image">
+
+        <p class="price">Prix : <span id="unitPrice">7500</span> DA</p>
+
+        <p class="description">
+            Une montre moderne et élégante, conçue pour les personnes qui aiment le style,
+            la précision et la qualité. Parfaite pour un usage quotidien ou professionnel.
+        </p>
+
+        <!-- Formulaire de commande -->
+        <form id="orderForm">
+
+            <label>Nom et Prénom</label>
+            <input type="text" name="nom" required>
+
+            <label>Numéro de téléphone</label>
+            <input type="tel" name="telephone" required>
+
+            <label>Wilaya</label>
+            <select name="wilaya" required>
+                <option value="">Choisissez votre wilaya</option>
+                <!-- 58 wilayas -->
+                <option>Adrar</option><option>Chlef</option><option>Laghouat</option>
+                <option>Oum El Bouaghi</option><option>Batna</option><option>Béjaïa</option>
+                <option>Biskra</option><option>Béchar</option><option>Blida</option>
+                <option>Bouira</option><option>Tamanrasset</option><option>Tébessa</option>
+                <option>Tlemcen</option><option>Tiaret</option><option>Tizi Ouzou</option>
+                <option>Alger</option><option>Djelfa</option><option>Jijel</option>
+                <option>Sétif</option><option>Saïda</option><option>Skikda</option>
+                <option>Sidi Bel Abbès</option><option>Annaba</option><option>Guelma</option>
+                <option>Constantine</option><option>Médéa</option><option>Mostaganem</option>
+                <option>M'Sila</option><option>Mascara</option><option>Ouargla</option>
+                <option>Oran</option><option>El Bayadh</option><option>Illizi</option>
+                <option>Bordj Bou Arréridj</option><option>Boumerdès</option>
+                <option>El Tarf</option><option>Tindouf</option><option>Tissemsilt</option>
+                <option>El Oued</option><option>Khenchela</option><option>Souk Ahras</option>
+                <option>Tipaza</option><option>Mila</option><option>Aïn Defla</option>
+                <option>Naâma</option><option>Aïn Témouchent</option>
+                <option>Ghardaïa</option><option>Relizane</option>
+                <option>Timimoun</option><option>Bordj Badji Mokhtar</option>
+                <option>Ouled Djellal</option><option>Béni Abbès</option>
+                <option>In Salah</option><option>In Guezzam</option>
+            </select>
+
+            <label>Adresse complète</label>
+            <input type="text" name="adresse" required>
+
+            <label>Type de livraison</label>
+            <div class="radio-group">
+                <label><input type="radio" name="livraison" value="Domicile" required> Livraison à domicile</label>
+                <label><input type="radio" name="livraison" value="Bureau"> Livraison au bureau</label>
+            </div>
+
+            <label>Quantité</label>
+            <input type="number" name="quantite" id="quantity" min="1" value="1" required>
+
+            <p class="total">
+                Prix total : <span id="totalPrice">7500</span> DA
+            </p>
+
+            <button type="submit">Commander maintenant</button>
+        </form>
+    </div>
+
+    <!-- JS -->
+    <script src="script.js"></script>
+</body>
+</html>
